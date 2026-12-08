@@ -492,8 +492,17 @@ body {
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
 }
 
+/* An input's intrinsic width is ~20 characters, so a field without a basis
+   holds that width and starves its neighbours on a phone. Short codes get a
+   small fixed basis; the growing field claims the rest and keeps a readable
+   minimum, wrapping the button to its own line when space runs out. */
+.field.sku {
+  flex: 0 1 6.5rem;
+  width: 6.5rem;
+}
+
 .field.grow {
-  flex: 1;
+  flex: 1 1 9rem;
 }
 
 .field.qty {
