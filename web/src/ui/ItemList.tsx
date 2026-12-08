@@ -56,7 +56,7 @@ export function ItemList({ items }: { items: ItemView[] }) {
 
       <form className="controls" onSubmit={submit}>
         <input
-          className="field"
+          className="field sku"
           value={sku}
           onChange={(e) => setSku(e.target.value)}
           placeholder="SKU"
